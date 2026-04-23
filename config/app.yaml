@@ -1,0 +1,24 @@
+chunk:
+  size_chars: 420
+  overlap_chars: 60
+
+retrieval:
+  dense_topk: 50
+  bm25_topk: 50
+  fusion_topk: 30
+  final_topk: 5
+  rrf_k: 60
+
+weights:
+  dense: 0.35
+  bm25: 0.40
+  rule: 0.25
+
+thresholds:
+  min_final_score: 0.30
+  max_same_doc_results: 2
+  near_dup_jaccard_threshold: 0.85
+
+runtime:
+  batch_size: 32
+  device: cpu

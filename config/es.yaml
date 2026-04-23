@@ -1,0 +1,4 @@
+es:
+  url: https://localhost:9200
+  index: kb_chunks_v1
+  request_timeout: 30

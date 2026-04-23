@@ -1,0 +1,11 @@
+elasticsearch==8.15.1
+sentence-transformers==3.0.1
+numpy==1.26.4
+PyYAML==6.0.2
+jieba==0.42.1
+tqdm==4.66.5
+rapidfuzz==3.9.7
+scikit-learn==1.5.1
+fastapi==0.112.2
+uvicorn==0.30.6
+pypdf==4.3.1
